@@ -1,0 +1,23 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build && node scripts/copy-static-assets.js",
+        "dev": "vite --host 127.0.0.1",
+        "preview": "vite preview --host 127.0.0.1"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.0.0",
+        "@vitejs/plugin-react": "^5.2.0",
+        "rollup": "npm:@rollup/wasm-node@^4.70.0",
+        "tailwindcss": "^4.0.0",
+        "vite": "^7.0.7"
+    },
+    "dependencies": {
+        "framer-motion": "^15.0.1",
+        "lucide-react": "^1.87.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1"
+    }
+}
